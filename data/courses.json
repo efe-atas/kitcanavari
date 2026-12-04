@@ -13175,6 +13175,37 @@
    "type": "Seminar (S)",
    "typeCode": "S"
   },
+  "0xADD3CB655DFF42319E5E5F058BDDC3BD": {
+   "catalogPaths": [
+    [
+     "2. Law Courses in Computer Science, Information Systems",
+     "2.2 Seminare"
+    ]
+   ],
+   "contentText": "This seminar is designed to instruct students in recognising legal questions as they relate to an interdisciplinary topic, classifying such questions along the hierarchy of norms, and solving them in a convincing argumentative manner. By focusing on „EU Fundamental Rights and EU Economic Law in Smart Cities“, we will discuss the influence of large cities and metropolises on their more rural periphery. Possible aspects of discussion are, inter alia,\n\ndemocratic legitimacy questions in such cases,\n\nelements of structural support/aid\n\napproaches to implement technical innovations in smart cities,\n\nquestions relating to the development of (large) infrastructures,\n\naspects of the efficient use of infrastructure, and\n\nenvironmental aspects.\n\nParticularly in times of increasingly comprehensive European regulation, European standards and regulatory approaches will be at the heart of the discussion while not neglecting their interplay with national regulation. Learning in more depth about the interplay of European and national regulation will further accustom participating students to discuss relevant legal questions across (legal) sectors and with a broader view on regulations’ effects.\n\nConducting the seminar in English intends to facilitate students to link their ideas and arguments to current European and international debates.",
+   "fingerprint": "ad9f973797806cf4",
+   "format": "On-Site",
+   "id": "0xADD3CB655DFF42319E5E5F058BDDC3BD",
+   "iliasUrl": "https://ilias.studium.kit.edu/goto.php?target=crs_2959929&client_id=produktiv",
+   "kitUrl": "https://campus.studium.kit.edu/english/events/catalog.php#!campus/all/event.asp?gguid=0xADD3CB655DFF42319E5E5F058BDDC3BD&tguid=0xD25DBD9C86874091993315DA11571AAF",
+   "language": "English",
+   "lecturers": [
+    {
+     "name": "Dr. Sebastian Kasper-Schöniger",
+     "unit": "KIT Department of Informatics (INFORMATIK) , IIWR Marsch (IIWR) , IIWR Zufall"
+    }
+   ],
+   "moduleIds": [
+    "M-INFO-107028"
+   ],
+   "number": "2400203",
+   "sessions": [],
+   "slots": [],
+   "sws": 2.0,
+   "title": "EU Fundamental Rights and EU Economic Law in Smart Cities",
+   "type": "Seminar (S)",
+   "typeCode": "S"
+  },
   "0xB8426D72BBEB40CAB7FE4E05536369A0": {
    "catalogPaths": [
     [
@@ -15305,6 +15336,68 @@
    "type": "Lecture (V)",
    "typeCode": "V"
   },
+  "0xD203887369C547C488B01EE898D20BFC": {
+   "catalogPaths": [],
+   "contentText": "This Seminar will cover relevant case laws concerning digital platforms such as Google, Meta, YouTube, Amazon etc. from the EU and the US courts. Through an in-depth analysis of court decisions and the associated legal frameworks/instruments governing digital public space and digital platforms, students would explore how judicial scrutiny translates into practical platform design choices such as content moderation, recommender systems, explainability, and user appeal mechanisms. Furthermore, students will learn about the distinct approaches of the EU and US courts in regulating platforms and protecting public law values such as human dignity, data protection and privacy, accountability and proportionality.",
+   "fingerprint": "5f28c5ecfcf0c400",
+   "format": "On-Site",
+   "id": "0xD203887369C547C488B01EE898D20BFC",
+   "iliasUrl": "https://ilias.studium.kit.edu/goto.php?target=crs_2994783&client_id=produktiv",
+   "kitUrl": "https://campus.studium.kit.edu/english/events/catalog.php#!campus/all/event.asp?gguid=0xD203887369C547C488B01EE898D20BFC&tguid=0xD25DBD9C86874091993315DA11571AAF",
+   "language": "English",
+   "lecturers": [
+    {
+     "name": "Abhilasha Abhilasha",
+     "unit": "Institut für Informations- und Wirtschaftsrecht (IIWR)"
+    }
+   ],
+   "moduleIds": [
+    "M-INFO-107028"
+   ],
+   "number": "2400221",
+   "sessions": [
+    {
+     "cancelled": false,
+     "date": "2026-11-02",
+     "end": "15:00",
+     "room": "07.08 SR 313",
+     "slot": 0,
+     "start": "10:00"
+    },
+    {
+     "cancelled": false,
+     "date": "2027-01-22",
+     "end": "17:00",
+     "room": "07.08 SR 313",
+     "slot": 1,
+     "start": "10:00"
+    }
+   ],
+   "slots": [
+    {
+     "count": null,
+     "day": "Mon",
+     "end": "15:00",
+     "firstDate": "2026-11-02",
+     "rhythm": "single",
+     "room": "07.08 SR 313",
+     "start": "10:00"
+    },
+    {
+     "count": null,
+     "day": "Fri",
+     "end": "17:00",
+     "firstDate": "2027-01-22",
+     "rhythm": "single",
+     "room": "07.08 SR 313",
+     "start": "10:00"
+    }
+   ],
+   "sws": 2.0,
+   "title": "Digital Platforms on Trial: EU and US Case Law Perspectives",
+   "type": "Seminar (S)",
+   "typeCode": "S"
+  },
   "0xD2467E39EEBB403AABB7740C4211B77C": {
    "catalogPaths": [
     [
@@ -17220,7 +17313,7 @@
     ]
    ],
    "contentText": "",
-   "fingerprint": "031a98446bc81ba0",
+   "fingerprint": "f32c55d75540455e",
    "format": "On-Site",
    "id": "0xF07455B98A774829ADA0AA4152AF6DA7",
    "iliasUrl": "https://ilias.studium.kit.edu/goto.php?target=crs_3023867&client_id=produktiv",
@@ -17443,14 +17536,6 @@
     },
     {
      "cancelled": false,
-     "date": "2027-01-15",
-     "end": "11:15",
-     "room": "40.50 Engler-Bunte-Hörsaal",
-     "slot": 1,
-     "start": "09:45"
-    },
-    {
-     "cancelled": false,
      "date": "2027-01-22",
      "end": "11:15",
      "room": "40.50 Engler-Bunte-Hörsaal",
@@ -17501,7 +17586,7 @@
      "cancelled": false,
      "date": "2027-01-15",
      "end": "11:15",
-     "room": "30.34 Lichttechnik-Hörsaal (LTI)",
+     "room": "30.41 Chemie-Hörsaal Nr. 3 (HS3)",
      "slot": 3,
      "start": "09:45"
     }
@@ -17517,7 +17602,7 @@
      "start": "14:00"
     },
     {
-     "count": 15,
+     "count": 14,
      "day": "Fri",
      "end": "11:15",
      "firstDate": "2026-10-30",
@@ -17540,7 +17625,7 @@
      "end": "11:15",
      "firstDate": "2027-01-15",
      "rhythm": "single",
-     "room": "30.34 Lichttechnik-Hörsaal (LTI)",
+     "room": "30.41 Chemie-Hörsaal Nr. 3 (HS3)",
      "start": "09:45"
     }
    ],
@@ -18273,7 +18358,7 @@
   }
  },
  "meta": {
-  "scrapedAt": "2026-12-03T03:27:34Z",
+  "scrapedAt": "2026-12-04T04:58:36Z",
   "spo": "88-979-H-2025",
   "term": "WS 26/27",
   "termGuid": "0xD25DBD9C86874091993315DA11571AAF",
@@ -19716,24 +19801,32 @@
    "title": "IT Security"
   },
   "M-INFO-107028": {
-   "assignment": null,
-   "bricks": [],
+   "assignment": "Compulsory elective",
+   "bricks": [
+    {
+     "ects": 3.0,
+     "id": "T-INFO-114094",
+     "title": "Seminar: Law and Legal Studies"
+    }
+   ],
    "description": {
-    "content": null,
-    "exam": null,
-    "objectives": null,
-    "prerequisites": null,
-    "workload": null
+    "content": "The module consists of a seminar that is thematically related to law. A list of approved courses will be published on the Internet.",
+    "exam": "See partial archievements (Teilleistung)",
+    "objectives": "The student\n\ndeals with a defined problem in the field of law,\n\nanalyzes and discusses problems within the framework of the courses and in the final seminar papers,\n\ndiscusses, presents and defends subject-specific arguments within a given task,\n\norganizes the preparation of the final seminar papers largely independently.\n\nAccompanied by the relevant examiners, the student practises independent scientific work when writing the final seminar papers and presenting them.\n\nStudents are familiar with the DFG Code of Conduct \"Guidelines for Safeguarding Good Scientific Practice\" and successfully apply these guidelines when writing their scientific work.",
+    "prerequisites": "See partial archievements (Teilleistung)",
+    "workload": "The total workload for this module is approx. 90 hours (3 credits) for attendance time, preparation and follow-up work as well as the course examination.\n\nThe actual workload varies depending on the specific seminar chosen and is described for the individual course."
    },
-   "ects": null,
-   "fields": [],
-   "id": "",
+   "ects": 3.0,
+   "fields": [
+    "Minor Studies: Law"
+   ],
+   "id": "M-INFO-107028",
    "kitUrl": "https://campus.studium.kit.edu/english/events/catalog.php#!campus/all/abstractModuleView.asp?gguid=0xD9A721CEAC954DBBA8A1114B150F0E7C&camvguid=0x7D461F10E26F483A8E7E164FDB7568DC&camvceid=CMPEL_D5C0309B&cafiguid=0x349AA4DF25064CF6B0B1CC9190594123&tguid=0xD25DBD9C86874091993315DA11571AAF",
-   "language": null,
-   "level": null,
-   "part": null,
-   "recurrence": null,
-   "title": ""
+   "language": "English",
+   "level": "4",
+   "part": "Elective Modules",
+   "recurrence": "Each term",
+   "title": "Seminar: Law and Legal Studies"
   },
   "M-INFO-107030": {
    "assignment": "Compulsory elective",
@@ -21937,6 +22030,7 @@
      "eventIds": [
       "0x78827763363B455EACE00708D45AF4F2",
       "0xD9A7407960F14A8F92A2F9F3D5319F98",
+      "0xADD3CB655DFF42319E5E5F058BDDC3BD",
       "0xD68A032260334E6FB446540ED9A1DFED"
      ],
      "id": "0x04B2521E1B4A4C938CA67D86077A08DC",
@@ -21999,6 +22093,10 @@
      "children": [],
      "eventIds": [
       "0x3DB27C712222421B8C7F80C5ACD8A2D2",
+      "0xD68A032260334E6FB446540ED9A1DFED",
+      "0xD9A7407960F14A8F92A2F9F3D5319F98",
+      "0xADD3CB655DFF42319E5E5F058BDDC3BD",
+      "0xD203887369C547C488B01EE898D20BFC",
       "0x6F5BF258CD0D4D359F82C963DFFD0732"
      ],
      "id": "0x349AA4DF25064CF6B0B1CC9190594123",

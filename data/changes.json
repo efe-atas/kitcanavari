@@ -1,6 +1,27 @@
 {
  "entries": [
   {
+   "at": "2026-12-04T04:58:36Z",
+   "eventId": "0xADD3CB655DFF42319E5E5F058BDDC3BD",
+   "eventTitle": "EU Fundamental Rights and EU Economic Law in Smart Cities",
+   "kind": "added",
+   "summary": "Added: 2400203 EU Fundamental Rights and EU Economic Law in Smart Cities"
+  },
+  {
+   "at": "2026-12-04T04:58:36Z",
+   "eventId": "0xD203887369C547C488B01EE898D20BFC",
+   "eventTitle": "Digital Platforms on Trial: EU and US Case Law Perspectives",
+   "kind": "added",
+   "summary": "Added: 2400221 Digital Platforms on Trial: EU and US Case Law Perspectives"
+  },
+  {
+   "at": "2026-12-04T04:58:36Z",
+   "eventId": "0xF07455B98A774829ADA0AA4152AF6DA7",
+   "eventTitle": "IT Security",
+   "kind": "room_changed",
+   "summary": "Room 30.34 Lichttechnik-Hörsaal (LTI) → 30.41 Chemie-Hörsaal Nr. 3 (HS3)"
+  },
+  {
    "at": "2026-12-03T03:27:34Z",
    "eventId": "0xD203887369C547C488B01EE898D20BFC",
    "eventTitle": "Digital Platforms on Trial: EU and US Case Law Perspectives",
