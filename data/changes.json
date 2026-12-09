@@ -1,6 +1,51 @@
 {
  "entries": [
   {
+   "after": [
+    "M-INFO-106495",
+    "M-INFO-108067"
+   ],
+   "at": "2026-12-09T17:39:26Z",
+   "before": [
+    "M-INFO-106495"
+   ],
+   "eventId": "0x28D7A3E268444FDEB0DCAD3724277A38",
+   "eventTitle": "Forschungspraktikum: Explainable Artificial Intelligence",
+   "kind": "modules_changed",
+   "summary": "Modules: M-INFO-106495 → M-INFO-106495, M-INFO-108067"
+  },
+  {
+   "at": "2026-12-09T17:39:26Z",
+   "eventId": "0x50B13FFBE4DE4B53A796E1D642B633D1",
+   "eventTitle": "Seminar: Exoskeletons & Motion Capture",
+   "kind": "slot_changed",
+   "summary": "Wed 14:00–15:30, Wed 14:00–15:30, Wed 14:00–15:30 → Wed 14:00–15:30, Wed 14:00–15:30, Wed 14:00–15:30, Wed 14:00–17:30, Wed 14:00–17:30, Wed 14:00–16:30"
+  },
+  {
+   "after": [
+    "Prof. Dr. Werner Nahm",
+    "Prof. Dr. Wilhelm Stork",
+    "Prof. Dr.-Ing. Eric Sax",
+    "Prof. Dr.-Ing. Peter Rost",
+    "Prof. Dr.-Ing. Sören Hohmann",
+    "Prof. Dr.-Ing. Thomas Zwick"
+   ],
+   "at": "2026-12-09T17:39:26Z",
+   "before": [
+    "Prof. Dr. Werner Nahm",
+    "Prof. Dr. Wilhelm Stork",
+    "Prof. Dr.-Ing. Eric Sax",
+    "Prof. Dr.-Ing. Laurent Schmalen",
+    "Prof. Dr.-Ing. Peter Rost",
+    "Prof. Dr.-Ing. Sören Hohmann",
+    "Prof. Dr.-Ing. Thomas Zwick"
+   ],
+   "eventId": "0xBFFAE1787FCB4D11AE2EADACB0D0F1A8",
+   "eventTitle": "Innovation Lab",
+   "kind": "lecturers_changed",
+   "summary": "Lecturers: Prof. Dr. Werner Nahm, Prof. Dr. Wilhelm Stork, Prof. Dr.-Ing. Eric Sax, Prof. Dr.-Ing. Laurent Schmalen, Prof. Dr.-Ing. Peter Rost, Prof. Dr.-Ing. Sören Hohmann, Prof. Dr.-Ing. Thomas Zwick → Prof. Dr. Werner Nahm, Prof. Dr. Wilhelm Stork, Prof. Dr.-Ing. Eric Sax, Prof. Dr.-Ing. Peter Rost, Prof. Dr.-Ing. Sören Hohmann, Prof. Dr.-Ing. Thomas Zwick"
+  },
+  {
    "at": "2026-12-04T04:58:36Z",
    "eventId": "0xADD3CB655DFF42319E5E5F058BDDC3BD",
    "eventTitle": "EU Fundamental Rights and EU Economic Law in Smart Cities",

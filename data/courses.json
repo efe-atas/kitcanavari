@@ -3951,7 +3951,7 @@
     ]
    ],
    "contentText": "Each student will select a topic in the field of Explainable Artificial Intelligence and study and analyze it in the context of Robot Learning. The organizers will suggest topics but the students are welcome suggest relevant topics. The students will then implement and evaluate several algorithms corresponding to the chosen topic. The experimental evaluation will be documented in a report and presented to their peers.\n\nIt is highly recommended to take this research project in combination with the “Explainable Artificial Intelligence” Seminar, where the students get the chance to acquire the required background on the literature.",
-   "fingerprint": "dd9a06737baa8a33",
+   "fingerprint": "f45a9a6116dcb3c7",
    "format": "On-Site",
    "id": "0x28D7A3E268444FDEB0DCAD3724277A38",
    "iliasUrl": "https://ilias.studium.kit.edu/goto.php?target=crs_3020763&client_id=produktiv",
@@ -3972,7 +3972,8 @@
     }
    ],
    "moduleIds": [
-    "M-INFO-106495"
+    "M-INFO-106495",
+    "M-INFO-108067"
    ],
    "number": "2400142",
    "sessions": [],
@@ -7004,7 +7005,7 @@
     ]
    ],
    "contentText": "This seminar provides insight into the current state of research and practical application of exoskeletons in medicine and their potential to improve the quality of life for people with and without physical impairments. On the other hand, there is an overview of various motion capture technologies, such as devices and methods for recording human movement, which play an important role in exoskeletons but have many other applications. Exoskeletons—also known as wearable robots—are used to improve mobility and are worn directly on the body to support or completely replace muscle strength. One type of exoskeleton assists people with limited mobility in walking, standing, and other physical activities, enabling them to regain their independence and participate in everyday activities. Other types of exoskeletons are used by healthy people to prevent injuries in difficult working conditions. Motion capture applications span many disciplines in which human behavior and movement are of interest, such as sports science, biomechanics, medicine, psychology, etc., but they also play an important role in the creation of animated films and computer games. In robotics, and especially in the development of exoskeletons, they are important for analyzing human-robot interaction and improving robot design and control. Various motion capture technologies exist for recording movement kinematics, ground reaction forces, and muscle activity. The seminar topics cover the spectrum of different exoskeleton types and motion capture technologies. Procedure: In a session during the first week of the semester, the seminar topic and the individual presentation topics will be presented in detail and assigned to students according to their preferences. Over the course of the semester, students will conduct literature research under supervision and prepare a presentation and a corresponding paper. Since most of the academic literature is in English, the paper should also be written in English. Presentations can be given in either English or German and will take place in one or more block sessions in the last third of the semester. There are still a few places available in the seminar for master's students. If you are interested, please contact jan.lau@kit.edu. The topic presentation will take place this semester on November 5 at 2:00 p.m. in Seminar Room 2, InformatiKOM 1.",
-   "fingerprint": "fd391a6f40e9f63f",
+   "fingerprint": "92e75769466523e0",
    "format": "On-Site",
    "id": "0x50B13FFBE4DE4B53A796E1D642B633D1",
    "iliasUrl": "https://ilias.studium.kit.edu/goto.php?target=crs_3019256&client_id=produktiv",
@@ -7048,6 +7049,30 @@
      "room": "50.19 Seminarraum 2",
      "slot": 2,
      "start": "14:00"
+    },
+    {
+     "cancelled": false,
+     "date": "2027-02-03",
+     "end": "17:30",
+     "room": "50.19 Seminarraum 2",
+     "slot": 3,
+     "start": "14:00"
+    },
+    {
+     "cancelled": false,
+     "date": "2027-02-10",
+     "end": "17:30",
+     "room": "50.19 Seminarraum 2",
+     "slot": 4,
+     "start": "14:00"
+    },
+    {
+     "cancelled": false,
+     "date": "2027-02-17",
+     "end": "16:30",
+     "room": "50.19 Seminarraum 2",
+     "slot": 5,
+     "start": "14:00"
     }
    ],
    "slots": [
@@ -7074,6 +7099,33 @@
      "day": "Wed",
      "end": "15:30",
      "firstDate": "2026-11-11",
+     "rhythm": "single",
+     "room": "50.19 Seminarraum 2",
+     "start": "14:00"
+    },
+    {
+     "count": null,
+     "day": "Wed",
+     "end": "17:30",
+     "firstDate": "2027-02-03",
+     "rhythm": "single",
+     "room": "50.19 Seminarraum 2",
+     "start": "14:00"
+    },
+    {
+     "count": null,
+     "day": "Wed",
+     "end": "17:30",
+     "firstDate": "2027-02-10",
+     "rhythm": "single",
+     "room": "50.19 Seminarraum 2",
+     "start": "14:00"
+    },
+    {
+     "count": null,
+     "day": "Wed",
+     "end": "16:30",
+     "firstDate": "2027-02-17",
      "rhythm": "single",
      "room": "50.19 Seminarraum 2",
      "start": "14:00"
@@ -14222,7 +14274,7 @@
     ]
    ],
    "contentText": "This lab is part of the module Student Innovation Lab. An application is required until 24.10.2021 via kit-sil.de. The lab is only selectable in combination with the lecture and seminar Entrepreneurship. The Innovation Lab will take two semesters. For further information, please consult the module handbook or the website of SIL (kit-sil.de).",
-   "fingerprint": "64d647942186ed6b",
+   "fingerprint": "0d710a648de085c3",
    "format": "On-Site",
    "id": "0xBFFAE1787FCB4D11AE2EADACB0D0F1A8",
    "iliasUrl": null,
@@ -14248,10 +14300,6 @@
     {
      "name": "Prof. Dr. Werner Nahm",
      "unit": "KIT Department of Electrical Engineering and Information Technology (ETIT) , Institut für Biomedizinische Technik (IBT)"
-    },
-    {
-     "name": "Prof. Dr.-Ing. Laurent Schmalen",
-     "unit": "KIT Department of Electrical Engineering and Information Technology (ETIT) , Institut für Nachrichtentechnik (CEL)"
     },
     {
      "name": "Prof. Dr.-Ing. Peter Rost",
@@ -18358,7 +18406,7 @@
   }
  },
  "meta": {
-  "scrapedAt": "2026-12-04T04:58:36Z",
+  "scrapedAt": "2026-12-09T17:39:26Z",
   "spo": "88-979-H-2025",
   "term": "WS 26/27",
   "termGuid": "0xD25DBD9C86874091993315DA11571AAF",
@@ -21610,6 +21658,35 @@
    "part": "Elective Modules: Cryptography and Security",
    "recurrence": "Each winter term",
    "title": "Seminar: Post-Quantum Cryptography (Information Security)"
+  },
+  "M-INFO-108067": {
+   "assignment": "Compulsory elective",
+   "bricks": [
+    {
+     "ects": 6.0,
+     "id": "T-INFO-115589",
+     "title": "Research Practical Course: Explainable Artificial Intelligence (2)"
+    }
+   ],
+   "description": {
+    "content": "Each student will select a topic in the field of Explainable Artificial Intelligence and study and analyze it in the context of Robot Learning. The organizers will suggest topics but the students are welcome suggest relevant topics. The students will then implement and evaluate several algorithms corresponding to the chosen topic. The experimental evaluation will be documented in a report and presented to their peers. It is highly recommended to take this research project in combination with the “Explainable Artificial Intelligence” Seminar, where the students get the chance to acquire the required background on the literature.",
+    "exam": "See partial achievements (Teilleistung).",
+    "objectives": "Students learn to understand and question complex scientific topics and to reproduce and verify published results. to reproduce and review published results. Students gain in-depth knowledge of interactive learning and experience with the use of novel learning methods.",
+    "prerequisites": "See partial achievements (Teilleistung).",
+    "workload": "Workload = 180h = 6 ECTS - Attendance time: 15h - Project work: 135h - Write scientific report + prepare presentation: 30h"
+   },
+   "ects": 6.0,
+   "fields": [
+    "Area of Specialization: Human-centred Machine Intelligence",
+    "Elective Studies in Informatics"
+   ],
+   "id": "M-INFO-108067",
+   "kitUrl": "https://campus.studium.kit.edu/english/events/catalog.php#!campus/all/abstractModuleView.asp?gguid=0x2F09915F59A14E848FD84A9E7A628AB6&camvguid=0x862ACF8C80064047866E826CD28D56EE&camvceid=CMPEL_072AC425&cafiguid=0x3524201C93B94B35A018401F23FC2A41&tguid=0xD25DBD9C86874091993315DA11571AAF",
+   "language": "English",
+   "level": "4",
+   "part": "Elective Modules: Human-centred Machine Intelligence",
+   "recurrence": "Each winter term",
+   "title": "Research Practical Course: Explainable Artificial Intelligence (2)"
   },
   "M-MACH-106902": {
    "assignment": "Compulsory elective",
