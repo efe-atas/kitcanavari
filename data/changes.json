@@ -1,6 +1,20 @@
 {
  "entries": [
   {
+   "at": "2026-12-16T00:01:45Z",
+   "eventId": "0x2C8FA65798FA41C0814B5AF1FAD151DA",
+   "eventTitle": "Robotics I - Introduction to Robotics",
+   "kind": "added",
+   "summary": "Added: 2424152 Robotics I - Introduction to Robotics"
+  },
+  {
+   "at": "2026-12-16T00:01:45Z",
+   "eventId": "0xE9D7DDBDF1644BFCBC48C96CFC99B2D5",
+   "eventTitle": "Machine Learning for Autonomous Agents and Decision Making",
+   "kind": "added",
+   "summary": "Added: 2400240 Machine Learning for Autonomous Agents and Decision Making"
+  },
+  {
    "at": "2026-12-14T20:26:33Z",
    "eventId": "0x2C8FA65798FA41C0814B5AF1FAD151DA",
    "eventTitle": "Robotics I - Introduction to Robotics",
