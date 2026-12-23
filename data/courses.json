@@ -12178,7 +12178,7 @@
     ]
    ],
    "contentText": "",
-   "fingerprint": "abfadb76b247d90e",
+   "fingerprint": "8f71f42f8f1fe00d",
    "format": "Blended (On-Site/Online)",
    "id": "0xA8789C226C774BD694EE716255C5B4F0",
    "iliasUrl": "https://ilias.studium.kit.edu/goto.php?target=crs_3056259&client_id=produktiv",
@@ -12218,6 +12218,30 @@
      "room": "50.28 Seminarraum 1",
      "slot": 0,
      "start": "17:30"
+    },
+    {
+     "cancelled": false,
+     "date": "2027-02-01",
+     "end": "13:00",
+     "room": "50.20 Raum 148",
+     "slot": 1,
+     "start": "10:30"
+    },
+    {
+     "cancelled": false,
+     "date": "2027-02-11",
+     "end": "19:00",
+     "room": "50.19 Seminarraum 2",
+     "slot": 2,
+     "start": "17:30"
+    },
+    {
+     "cancelled": false,
+     "date": "2027-02-12",
+     "end": "15:30",
+     "room": "50.28 Seminarraum 1",
+     "slot": 3,
+     "start": "14:00"
     }
    ],
    "slots": [
@@ -12229,6 +12253,33 @@
      "rhythm": "single",
      "room": "50.28 Seminarraum 1",
      "start": "17:30"
+    },
+    {
+     "count": null,
+     "day": "Mon",
+     "end": "13:00",
+     "firstDate": "2027-02-01",
+     "rhythm": "single",
+     "room": "50.20 Raum 148",
+     "start": "10:30"
+    },
+    {
+     "count": null,
+     "day": "Thu",
+     "end": "19:00",
+     "firstDate": "2027-02-11",
+     "rhythm": "single",
+     "room": "50.19 Seminarraum 2",
+     "start": "17:30"
+    },
+    {
+     "count": null,
+     "day": "Fri",
+     "end": "15:30",
+     "firstDate": "2027-02-12",
+     "rhythm": "single",
+     "room": "50.28 Seminarraum 1",
+     "start": "14:00"
     }
    ],
    "sws": 2.0,
@@ -18437,7 +18488,7 @@
   }
  },
  "meta": {
-  "scrapedAt": "2026-12-21T11:31:36Z",
+  "scrapedAt": "2026-12-23T11:10:47Z",
   "spo": "88-979-H-2025",
   "term": "WS 26/27",
   "termGuid": "0xD25DBD9C86874091993315DA11571AAF",

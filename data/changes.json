@@ -1,6 +1,13 @@
 {
  "entries": [
   {
+   "at": "2026-12-23T11:10:47Z",
+   "eventId": "0xA8789C226C774BD694EE716255C5B4F0",
+   "eventTitle": "Seminar: Critical topics in AI",
+   "kind": "slot_changed",
+   "summary": "Wed 17:30–19:00 → Fri 14:00–15:30, Mon 10:30–13:00, Thu 17:30–19:00, Wed 17:30–19:00"
+  },
+  {
    "at": "2026-12-21T11:31:36Z",
    "eventId": "0xEC323E90061F499E8B079C663675997C",
    "eventTitle": "International Entrepreneurship and Brand Development",
